@@ -1,5 +1,7 @@
+import SpellCheckApp from "./SpellCheckApp";
+
 function App() {
-  return <></>;
+  return <SpellCheckApp />;
 }
 
 export default App;
